@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Deep Obsidian Backdrop -->
+    <radialGradient id="obsidianBg" cx="35%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#131C28" />
+      <stop offset="60%" stop-color="#090D14" />
+      <stop offset="100%" stop-color="#05070A" />
+    </radialGradient>
+
+    <!-- Iridescent Cyan-White Edge Gradient -->
+    <linearGradient id="cyberEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#82D9E8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    <!-- Faceted Crystal Core Fill -->
+    <linearGradient id="crystalFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#82D9E8" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#080A0D" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Obsidian Tile -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#obsidianBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Outer Hexagonal Cyber Shield -->
+  <polygon
+    points="32,7 53,19.5 53,44.5 32,57 11,44.5 11,19.5"
+    fill="url(#crystalFill)"
+    stroke="url(#cyberEdge)"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner 3D Icosahedron Facet Lines -->
+  <polyline points="11,19.5 32,31 53,19.5" fill="none" stroke="#82D9E8" stroke-opacity="0.35" stroke-width="1.2" />
+  <line x1="32" y1="31" x2="32" y2="57" stroke="#82D9E8" stroke-opacity="0.35" stroke-width="1.2" />
+
+  <!-- Sharp Custom Geometric 'A' Monogram Blade -->
+  <path
+    d="M32 15 L44.5 44 H38.5 L32 28 L25.5 44 H19.5 L32 15 Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Glowing Cyan Crossbar & Core Node -->
+  <polygon points="24,36 40,36 38,40.5 26,40.5" fill="#82D9E8" />
+  <circle cx="32" cy="11" r="2" fill="#82D9E8" />
+</svg>
